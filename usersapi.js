@@ -15,6 +15,9 @@ app.get('/',(req,res)=>{
 app.get('/users',(req,res)=>{
     res.json(users);
 });
+app.post('/users', (req, res) => {
+    res.send("User created");
+});
 app.listen(port,()=>{
     console.log("server is running");
 });
